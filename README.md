@@ -13,5 +13,5 @@ O que me interessa, no fim, é saber que o que construí resolveu um problema de
 ## Código aberto
 
 - **[claude-session-sync](https://github.com/eleotherium/claude-session-sync)**: comece uma conversa com o Claude Code em um computador e continue em outro.
-- **[playwright-mcp-local-service](https://github.com/eleotherium/playwright-mcp-local-service)**: dá a agentes de IA acesso ao seu Chrome real, com um único serviço no lugar de dezenas de processos.
+- **[playwright-mcp-local-service](https://github.com/eleotherium/playwright-mcp-local-service)**: dá a agentes de IA acesso ao seu Chrome real, pra quem não tem ram sobrando.
 - **[Folhetim](https://github.com/eleotherium/folhetim)**: plataforma de publicação com newsletter e painel de edição, sem servidor para manter.
