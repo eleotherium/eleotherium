@@ -7,7 +7,7 @@ Hoje defino arquitetura, coordeno o time de tecnologia e cuido para que tudo con
 
 O que me interessa, no fim, é saber que o que construí resolveu um problema de verdade para alguém.
 
-Também pesquiso o impacto do uso de IA na linguagem: o que muda no jeito como a gente escreve em português quando parte do texto passa por uma máquina.
+Atualmente também estou a frente de uma pesquisa que busca medir o impacto do uso de IA na linguagem: o que muda no jeito como a gente escreve e fala português quando tanto do que consumimos é gerado por IAs?
 
 **[Vamos conversar no LinkedIn](https://www.linkedin.com/in/gabriel-eleot%C3%A9rio-782477257/)**
 
