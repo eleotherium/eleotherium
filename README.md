@@ -9,7 +9,7 @@ O que me interessa, no fim, é saber que o que construí resolveu um problema de
 
 **[Vamos conversar no LinkedIn](https://www.linkedin.com/in/gabriel-eleot%C3%A9rio-782477257/)**
 
-Pra completar a alma, tenho meu próprio blog: o **[Cartilhas](https://cartilhas.eleotherium.com/)** e também perfil no [Substack](https://eleutherio.substack.com/?utm_campaign=github)** (nada sobre tecnologia aqui)
+Pra completar a alma, tenho meu próprio blog: o **[Cartilhas](https://cartilhas.eleotherium.com/)** e também perfil no **[Substack](https://eleutherio.substack.com/?utm_campaign=github)** (nada sobre tecnologia aqui)
 
 A fotografia é outra paixão, que eventualmente se mistura com desenvolvimento, dá uma olhada na **[Manifesto Visual](https://manifestovisual.site)**
 
