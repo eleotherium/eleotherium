@@ -8,7 +8,8 @@ Hoje defino arquitetura, coordeno o time de tecnologia e cuido para que tudo con
 O que me interessa, no fim, é saber que o que construí resolveu um problema de verdade para alguém.
 
 **[Vamos conversar no LinkedIn](https://www.linkedin.com/in/gabriel-eleot%C3%A9rio-782477257/)**
-
+**[Pra completar a alma, tenho meu próprio blog:](https://cartilhas.eleotherium.com/)**
+**[e também perfil no substack (nada sobre tecnologia aqui):](https://eleutherio.substack.com/?utm_campaign=github)**
 ## Código aberto
 
 - **[claude-session-sync](https://github.com/eleotherium/claude-session-sync)**: comece uma conversa com o Claude Code em um computador e continue em outro.
