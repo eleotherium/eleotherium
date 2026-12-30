@@ -1,9 +1,8 @@
 # Gabriel Eleotério
 
-**Tech lead na Tiro na Lua Educação.** Lidero a tecnologia por trás de projetos de educação que alcançam milhares de estudantes.
+**Tech lead na Tiro na Lua Educação.** Lidero a estrutura que permite a existência de projetos que impactam milhares de pessoas, e a educação no meu país.
 
-Comecei na Engenharia de Energias e entrei na tecnologia pela ponta mais operacional: organizando comunidades e escolas públicas. Conheci os problemas de perto antes de construir as soluções, e isso ainda guia como trabalho.
-
+Comecei estudando Engenharia de Energias como primeira graduação, onde refinei meu gosto por resolver problemas, e migrei para área de desenvolvimento (long story short). Entender dores de perto antes de construir as soluções, isso guia como trabalho.
 Hoje defino arquitetura, coordeno o time de tecnologia e cuido para que tudo continue funcionando quando muita gente depende. Gosto de abrir o capô de qualquer coisa, seja sistema, processo ou problema de gente, antes de aceitar que ela simplesmente funciona.
 
 O que me interessa, no fim, é saber que o que construí resolveu um problema de verdade para alguém.
