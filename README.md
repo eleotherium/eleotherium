@@ -7,6 +7,8 @@ Hoje defino arquitetura, coordeno o time de tecnologia e cuido para que tudo con
 
 O que me interessa, no fim, é saber que o que construí resolveu um problema de verdade para alguém.
 
+Também pesquiso o impacto do uso de IA na linguagem: o que muda no jeito como a gente escreve em português quando parte do texto passa por uma máquina.
+
 **[Vamos conversar no LinkedIn](https://www.linkedin.com/in/gabriel-eleot%C3%A9rio-782477257/)**
 
 Pra completar a alma, tenho meu próprio blog: o **[Cartilhas](https://cartilhas.eleotherium.com/)** e também perfil no **[Substack](https://eleutherio.substack.com/?utm_campaign=github)** (nada sobre tecnologia aqui)
