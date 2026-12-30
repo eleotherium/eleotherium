@@ -11,8 +11,7 @@ Atualmente também estou a frente de uma pesquisa que busca medir o impacto do u
 
 **[Vamos conversar no LinkedIn](https://www.linkedin.com/in/gabriel-eleot%C3%A9rio-782477257/)**
 
-Pra completar a alma, tenho meu próprio blog: o **[Cartilhas](https://cartilhas.eleotherium.com/)** e também perfil no **[Substack](https://eleutherio.substack.com/?utm_campaign=github)** (nada sobre tecnologia aqui)
-A fotografia é outra paixão, que eventualmente se mistura com desenvolvimento, dá uma olhada na **[Manifesto Visual](https://manifestovisual.site)**
+Pra completar a alma, tenho meu próprio blog: o **[Cartilhas](https://cartilhas.eleotherium.com/)** e também perfil no **[Substack](https://eleutherio.substack.com/?utm_campaign=github)** (nada sobre tecnologia aqui). A fotografia é outra paixão, que eventualmente se mistura com desenvolvimento, dá uma olhada na **[Manifesto Visual](https://manifestovisual.site)**
 
 ## Código aberto
 
