@@ -12,6 +12,9 @@ O que me interessa, no fim, é saber que o que construí resolveu um problema de
 **[Pra completar a alma, tenho meu próprio blog: o Cartilhas](https://cartilhas.eleotherium.com/)**
 
 **[e também perfil no substack (nada sobre tecnologia aqui):](https://eleutherio.substack.com/?utm_campaign=github)**
+
+**[Também fotografo, na Manifesto Visual: menos pose, mais verdade](https://manifestovisual.site)**
+
 ## Código aberto
 
 - **[claude-session-sync](https://github.com/eleotherium/claude-session-sync)**: comece uma conversa com o Claude Code em um computador e continue em outro.
